@@ -17,7 +17,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "styled-components": "^6.7.0",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "use-sound": "^5.0.0"
   },
   "overrides": {
